@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans+JP:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family: "Noto+Sans";
+        
+}
+.header1{
+    height: 100vh;
+    background: url(../imagenes/principal.jpeg);
+    background-size: 100% 100%;
+    padding: 100px;
+}
+.subtitulo{
+    padding: 5px 15px;
+    background-color: rgb(88, 44, 3);
+    color: rgb(245, 243, 113);
+    text-align: center;
+    font-size: 0.8rem;
+    width: 190px;
+}
+.titulo{
+    color: rgb(255, 255, 255);
+    font-size: 5rem;
+    padding: 10px 0;
+    width: 450px;
+}
+.descripcion{
+    color: white;
+    text-align: left;
+    justify-content: left;
+    width: 35%;
+}
+.tarjeta{
+    display: flex;
+    text-align: center;
+    background-color: white;
+    height: 80px;
+    width: 624px;
+    color: black;
+    border-radius: 5px;
+    
+}
+.texto,.texto2,.texto3{
+    padding: 10px ;
+    padding-top: 20px; /*El padding-top sirve para aumentar el margen interno de la parte superior del contenido*/
+    padding-left: 10px;/*sirve para agregarle el margen interno de la parte izquierda del contenido*/
+    
+}
+.u{
+    font-size: 0.7rem
+}
+.pregunta{
+    padding: 10px;
+    color: gray;
+}
+.tipo{
+    font-size: 0.7rem;
+    color: gray;
+}
+.tipo2{
+    padding: 10px;
+}
+.precio{
+    font-size: 0.7rem;
+}
+.precio2{
+    padding: 10px;
+    color: gray;
+}
+.buscar{
+    color: white;
+    padding-top: 15px ;
+    background: rgb(2, 2, 56);
+    height: 60px;
+    width: 150px;
+    border-radius: 7px;
+}
+.texto4{
+    margin: 10px;
+    padding-left: 30px;
+}
+.tarjeta-inferior{
+    display: flex;
+    text-align: center;
+    color: black;
+
+}
+.parte1,.parte2,.parte3 {
+  text-align: center;
+  width: 250px;
+}
+
+.logos{
+    display: flex;
+    padding: 100px;
+    text-align: left;
+    width: 100%;
+    background: rgb(233, 231, 231);
+    border-radius: 5px;
+    align-items: center;
+}
+#Foto1, #Foto2, #Foto3{
+    width: 35px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 5px gray;
+    background: white;
+}
+.titulo1, .titulo2, .titulo3{
+    font-size: 1.5rem;
+}
+.logouno,.logodos, .logotres{
+    padding: 15px;
+    width: 370px;
+}
+.parte1{
+    padding: 100px;
+}
+.parrafos-parte1{
+    display: flex;
+    background: white;
+    border-radius: 5px;
+}
+.titulo-parte1{
+    font-size: 3rem;
+}
+.parrafo1{
+    width: 85%;
+    text-align: left;
+    color: rgb(78, 78, 78);
+}
+.parrafo2{
+    text-align: right;
+    justify-content: right;
+    font-size: 0.8rem;
+    margin-left: 1000px;
+}
+.propiedades{
+    padding-top: 25px;
+    padding-bottom: 50px;
+}
+.card-parte1, .card-parte2, .card-parte3, .card-parte4{
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    gap: 15PX;
+}
+#img1-casa{
+    height: auto;
+    width: 55%;
+
+}
+#img2-casa{
+    height: auto;
+    width: 95%;
+}
+#img3-casa{
+    height: 350px;
+    width: 400px;
+}
+#img4-casa{
+    height: 390px;
+    width: 730px;
+    margin-left: 0px;
+}
+.oculto{
+    color: white;
+}
+.tit1-casa, .tit2-casa, .tit3-casa, .tit4-casa, .pre1-casa, .pre2-casa, .pre3-casa, .pre4-casa{
+    padding-bottom: 7px;
+    font-weight: 600;
+}
+.loc1-casa, .loc2-casa, .loc3-casa, .loc4-casa, .tam1-casa, .tam2-casa, .tam3-casa, .tam4-casa{
+    font-size: 0.5rem;
+    color: rgb(41, 41, 41);
+}
+.parte1-2{
+    width: 46%;
+}
+.parte1-4{
+    width: 54%;
+}
+.parte2-4{
+    width: 30%;
+}
+.parte3{
+    display: flex;
+    padding: 100px;
+    text-align: left;
+    width: 100%;
+    background: rgb(3, 8, 75);
+    align-items: center;
+    justify-content: center;
+}
+#comillas{
+    width: auto;
+    height: 50px;
+}
+.til3{
+    font-size: 3rem;
+    color: white;
+    width: 85%;
+}
+.par3{
+    color: white;
+    width: 60%;
+}
+#Estrella{
+    width: 15px;
+    height: 15px;
+}
+.footer-parte3{
+    background-color: rgb(5, 5, 34);
+    padding: 25px;
+    width: 70%;
+    border-radius: 15px;
+}
+.persona{
+    display: flex;
+}
+#persona{
+    width: auto;
+    height: 80px;
+    border-radius: 15px;
+}
+.footer-parrafo{
+    color: white;
+    font-style: italic;
+    
+}
+.datos{
+    padding: 20px;
+    color: white;
+}
+.nombre{
+    font-weight: bold;
+}
+.puesto{
+    font-size: 0.7rem;
+}
+.penultimo{
+    display: flex;
+    justify-content: right;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-image: url(../imagenes/city-map-town-streets-downtown-gps-navigation-plan-abstract-transportation-scheme-drawing-scheme-town-white-line-road-on-gray-background-urban-pattern-texture-vector.jpg);
+}
+.cuadro{
+    height: 500px;
+    background: rgba(255, 255, 255, 0.85);
+    width: 45%;
+    padding: 50px;
+    border-radius: 5px;
+}
+.p-titulo{
+    font-size: 2.5rem;
+    padding-bottom:5px;
+}
+.headerpreg{
+    display: flex;
+}
+.espacio0{
+    display: flex;
+    border: 5px;
+    gap: 15px;
+    height: 2rem;
+}
+.espacio1, .espacio2, .espacio3{
+    background-color: rgb(226, 226, 226);
+    border-radius: 5px;
+    color: rgb(226, 226, 226);
+}
+.espacio3{
+    height: 8rem;
+    width: 405px;
+}
+.c-1, .c-2, .c-3, .c-4{
+    font-size: 0.5rem;
+    width: 50%;
+}
+.c-5{
+    display: flex;
+    background-color: rgb(2, 2, 41);
+    border-radius: 15px;
+    color: white;
+    height: 3rem;
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.bodypreg{
+    display: flex;
+    background-color: rgb(226, 226, 226);
+    border-radius: 5px;
+    height: 2rem;
+    align-items: center;
+    padding: 10px;
+    width: 405px;
+}
+.simbolos{
+    color: rgb(226, 226, 226);
+}
+.fin{
+    display: flex;
+    padding: 25px 50px 25px 50px;
+    background-color: rgb(1, 1, 46);
+}
+.f1{
+    width: 10%;
+    font-weight: bold;
+    color: white;
+    padding-left: 30px;
+}
+.f2{
+    width: 15%;
+    color: rgb(78, 78, 255);
+
+}
+.f3{
+    width: 15%;
+    color: rgb(78, 78, 255);
+}
+.f4{
+    width: 15%;
+    color: rgb(78, 78, 255);
+}
+.f5{
+    width: 10%;
+    color: rgb(78, 78, 255);
+}
+.f6{
+    width: 35%;
+    color: rgb(10, 201, 191);
+}
